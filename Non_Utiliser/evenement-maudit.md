@@ -41,11 +41,11 @@ La commande **`/halloween`** ouvre le menu principal de la mise à jour. Il perm
 
 ### 👁️ Caisse Maudite
 
-La nouvelle [**Caisse Maudite**](les-caisses.md#caisse-maudite) contient notamment l'**Armure Maudite**, des armes de classe et des outils maudits, des familiers ainsi que différentes récompenses liées à l'événement.
+La nouvelle [**Caisse Maudite**](../le-gameplay/les-caisses.md#caisse-maudite) contient notamment l'**Armure Maudite**, des armes de classe et des outils maudits, des familiers ainsi que différentes récompenses liées à l'événement.
 
 ### 🦴 Nouvelles œuvres archéologiques
 
-Trois nouvelles œuvres rejoignent le musée : la **Faucheuse**, le **Médecin de la Peste** et **Wyvern**. Toutes leurs pièces peuvent être obtenues grâce aux [**fouilles archéologiques**](archeologie.md) et dans le **Donjon Maudit**.
+Trois nouvelles œuvres rejoignent le musée : la **Faucheuse**, le **Médecin de la Peste** et **Wyvern**. Toutes leurs pièces peuvent être obtenues grâce aux [**fouilles archéologiques**](../le-gameplay/archeologie.md) et dans le **Donjon Maudit**.
 
 ### 📜 Parchemin Maudit
 
@@ -72,7 +72,7 @@ Il existe trois moyens d'obtenir des **Écus Maudits**.
 
 ### ⛏️ Fouilles archéologiques
 
-Chaque [**fouille archéologique**](archeologie.md) rapporte **15 Écus Maudits**. Cette méthode est peu recommandée en raison de son faible rendement.
+Chaque [**fouille archéologique**](../le-gameplay/archeologie.md) rapporte **15 Écus Maudits**. Cette méthode est peu recommandée en raison de son faible rendement.
 
 ### 🧪 Chaudron magique
 
