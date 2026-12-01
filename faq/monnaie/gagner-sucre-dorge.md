@@ -70,4 +70,12 @@ Il existe **<mark style="color:green;"><strong>4 types de flocons</strong></mark
   </tr>
 </table>
 
+### 🔷 <mark style="color:blue;">L'Événement de Noël 2026 🎄</mark>
+
+Pendant l'**<mark style="color:green;"><strong>Événement de Noël 2026</strong></mark>**, vous pouvez aussi obtenir des **<mark style="color:green;"><strong>sucres d'orge 🍭</strong></mark>** en réalisant la **<mark style="color:green;"><strong>quête du jour du calendrier de l'Avent</strong></mark>** et en retrouvant les **<mark style="color:green;"><strong>boules de Noël</strong></mark>** cachées dans le village principal du spawn. Toutes les informations sont sur la page de l'[**Événement de Noël**](../../le-gameplay/evenement-noel.md).
+
+{% hint style="warning" %}
+**⚠️ Attention ‼ :** Chaque Noël apporte sa **<mark style="color:green;"><strong>propre monnaie</strong></mark>**. Les **<mark style="color:green;"><strong>sucres d'orge de Noël 2026</strong></mark>** ne sont **<mark style="color:green;"><strong>PAS les mêmes</strong></mark>** que ceux présentés plus haut : ils seront utilisés lors de la **<mark style="color:green;"><strong>deuxième partie de l'événement</strong></mark>**.
+{% endhint %}
+
 Vous avez désormais toutes les informations pour comprendre l’**<mark style="color:green;"><strong>utilité des sucres d'orge</strong></mark>**. À vous maintenant d’en obtenir le plus possible ! 😏

@@ -8,17 +8,11 @@ Retrouvez ici les **événements temporaires** actuellement disponibles ainsi qu
 
 ## 👁️ Événements Temporaires
 
-### L'Événement Black Friday
+### L'Événement de Noël
 
-Récupérez une **récompense gratuite quotidienne**, progressez dans les **paliers individuels et communautaires** et découvrez les offres spéciales de l'événement.
+Récupérez une **récompense chaque jour** dans le **calendrier de l'Avent**, accomplissez la **quête du jour** et partez à la recherche des **100 boules de Noël** cachées dans le spawn.
 
-[**Découvrir l'Événement Black Friday →**](black-friday.md)
-
-### L'Événement Maudit
-
-Récupérez des **Écus Maudits** grâce aux fouilles archéologiques, au Chaudron magique et au Donjon Maudit, puis dépensez-les dans la boutique de l'événement.
-
-[**Découvrir l'Événement Maudit →**](evenement-maudit.md)
+[**Découvrir l'Événement de Noël →**](evenement-noel.md)
 
 ## 🔄 Événements Récurrents
 

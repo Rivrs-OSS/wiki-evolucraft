@@ -53,7 +53,7 @@ Il contient :
 
 ## 🎁 Caisse Black Friday
 
-Cette partie du menu permet d'acheter des **Clés Black Friday** afin d'ouvrir la [**Caisse Black Friday**](les-caisses.md#caisse-black-friday).
+Cette partie du menu permet d'acheter des **Clés Black Friday** afin d'ouvrir la [**Caisse Black Friday**](../le-gameplay/les-caisses.md#caisse-black-friday).
 
 Trois de ses récompenses changent chaque jour. L'offre **légendaire** contient toujours une **ancienne clé**, tandis que les lots des offres **épique** et **mythique** sont plus variés.
 
