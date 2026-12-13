@@ -7,12 +7,13 @@ description: Retrouvez ici toutes les informations sur les bonbons.
 Les <mark style="color:green;">**bonbons**</mark> servent à <mark style="color:green;">**faire progresser vos familiers (pets)**</mark>.  
 En augmentant leur niveau, ils vous offrent des <mark style="color:green;">**avantages variés**</mark> comme plus d’<mark style="color:green;">**argent toutes les heures**</mark>, des <mark style="color:green;">**bonus de métiers**</mark>, des <mark style="color:green;">**réductions sur la vente d’items**</mark> ou encore des <mark style="color:green;">**effets spéciaux**</mark> pouvant vous aider tout au long de l’aventure.  
 
-Ces <mark style="color:green;">**bonbons**</mark> existent en **5 raretés différentes**. Plus la rareté est élevée, plus ils donnent d’<mark style="color:green;">**XP**</mark> :  
+Ces <mark style="color:green;">**bonbons**</mark> existent en **5 raretés différentes**, auxquelles s'ajoute un **bonbon spécial de Noël**. Plus la rareté est élevée, plus ils donnent d’<mark style="color:green;">**XP**</mark> :  
 * <mark style="color:green;">**Bonbon à la Pomme 🍏**</mark> _( +6 XP )_  
 * <mark style="color:yellow;">**Bonbon à l’Orange 🍊**</mark> _( +12 XP )_  
 * <mark style="color:blue;">**Bonbon à la Myrtille 🔵**</mark> _( +24 XP )_  
 * <mark style="color:purple;">**Bonbon aux Raisins 🍇**</mark> _( +32 XP )_  
 * <mark style="color:red;">**Bonbon à la Fraise 🍓**</mark> _( +50 XP )_  
+* <mark style="color:red;">**Bonbon Sucre d'Orge 🍭**</mark> _( +75 XP )_ : bonbon spécial de l'[**événement de Noël 🎄**](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel), obtenable dans la [**Caisse Sucre d'Orge**](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-sucre-dorge) , le [**Donjon de Noël Héroïque**](https://wiki.evolucraft.fr/codex/donjons/noel-heroique) et les [**paliers communautaires**](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#les-paliers-dachat)  
 
 ## 💠 Où en obtenir ? 📌
 
@@ -337,5 +338,13 @@ Voici le tableau indiquant le <mark style="color:green;">**nombre d’XP requis 
     <td><mark style="color:red;"><strong>56 bonbons</strong></mark></td>
     <td><mark style="color:red;"><strong>57 bonbons</strong></mark></td>
     <td><mark style="color:red;"><strong>58 bonbons</strong></mark></td>
+  </tr>
+  <tr>
+    <td><mark style="color:red;"><strong>Bonbons Sucre d'Orge 🍭</strong></mark></td>
+    <td><mark style="color:red;"><strong>37 bonbons</strong></mark></td>
+    <td><mark style="color:red;"><strong>37 bonbons</strong></mark></td>
+    <td><mark style="color:red;"><strong>38 bonbons</strong></mark></td>
+    <td><mark style="color:red;"><strong>38 bonbons</strong></mark></td>
+    <td><mark style="color:red;"><strong>39 bonbons</strong></mark></td>
   </tr>
 </table>

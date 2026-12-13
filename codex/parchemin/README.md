@@ -15,7 +15,7 @@ Avec dans un premier temps <mark style="color:green;">**5 parchemins classiques*
 ### - 🔴 [<mark style="color:red;">Parchemin Impossible</mark>](https://wiki.evolucraft.fr/codex/parchemin/classique#parchemin-impossible)
 
 ## 🔸 <mark style="color:blue;">Les parchemins événements</mark>
-Mais également  <mark style="color:green;">**9 parchemins issus d'événements**</mark>
+Mais également  <mark style="color:green;">**11 parchemins issus d'événements**</mark>
 ### - 🌊 [<mark style="color:blue;">Parchemin Abyssal</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-abyssal)
 ### - 🧛‍♂️ [<mark style="color:orange;">Parchemin Halloween</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-halloween)
 ### - ❄️ [<mark style="color:blue;">Parchemin Givré</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-givre)
@@ -25,3 +25,5 @@ Mais également  <mark style="color:green;">**9 parchemins issus d'événements*
 ### - 🎃 [<mark style="color:red;">Parchemin Citrouille</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-citrouille)
 ### - 🩸 [<mark style="color:red;">Parchemin Lune de Sang</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-lune-de-sang)
 ### - 🍪 [<mark style="color:red;">Parchemin Pain d'Épices</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-pain-depice)
+### - 👁️ [<mark style="color:purple;">Parchemin Maudit</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-maudit)
+### - 🍭 [<mark style="color:red;">Parchemin Sucre d'Orge</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-sucre-dorge)

@@ -102,6 +102,8 @@
   * [🩸 Lune de Sang](codex/donjons/lune-de-sang.md)
   * [⛰️ Caverne](codex/donjons/caverne.md)
   * [⚗️ Laboratoire](codex/donjons/labo.md)
+  * [🎄 Noël](codex/donjons/noel.md)
+  * [⭐ Noël Héroïque](codex/donjons/noel-heroique.md)
 * [🥼 Les Armures](codex/armure.md)
 * [🛠️ Les Outils](codex/outils/README.md)
   * [🤠 Outils de l'Aventurier](codex/outils/aventurier.md)

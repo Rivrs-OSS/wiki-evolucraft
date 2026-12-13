@@ -824,6 +824,150 @@ Les <mark style="color:purple;">outils Maudits</mark> s'obtiennent dans la [<mar
   </tr>
 </table>
 
+## 🍭◦ <mark style="color:red;">Outils Sucre d'Orge</mark>
+
+### 🔹 <ins>Son obtention</ins>🤔
+
+L'<mark style="color:red;">Épée</mark>, le <mark style="color:red;">Planteur</mark>, le <mark style="color:red;">Bâton de Pousse</mark> et le <mark style="color:red;">Sceptre du Bâtisseur en Sucre d'Orge</mark> s'obtiennent dans la [<mark style="color:red;">Caisse Sucre d'Orge</mark>](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-sucre-dorge). Tous les outils Sucre d'Orge peuvent également s'acheter dans [<mark style="color:green;">l'hôtel de vente</mark>](https://wiki.evolucraft.fr/le-gameplay/le-commerce#hotel-des-ventes).
+
+### 🔹 <ins>Son aperçu</ins>🔍
+
+<table border="1" cellspacing="0" cellpadding="6">
+  <tr>
+    <td align="center"><strong><ins>Nom</ins> 🏷️</strong></td>
+    <td align="center"><strong><ins>Enchantement</ins> 📖</strong></td>
+    <td align="center"><strong><ins>Durabilité</ins> 📏</strong></td>
+    <td align="center"><strong><ins>Effet</ins> ✨</strong></td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Épée en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/Epee.png" alt="Épée en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Tranchant V</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Châtiment VI</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Fléau des Arthropodes VI</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Affilage III</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Butin X</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>4 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Effet</mark> Supplémentaire ❌</strong></p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Planteur en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/Planteur.png" alt="Planteur en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Fortune IV</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Efficacité VII</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>10 000</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Effet Planteur</strong></mark> : Plante les graines de votre inventaire dans une zone de 5x5.</p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Bâton de Pousse en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/BatonDePousse.png" alt="Bâton de Pousse en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Enchantement</mark> ❌</strong></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>1 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Effet Pousse Instantanée</strong></mark> : Fait pousser instantanément les cultures dans une zone de 3x3.</p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Sceptre du Bâtisseur en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/SceptreBatisseur.png" alt="Sceptre du Bâtisseur en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Enchantement</mark> ❌</strong></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>1 200</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Effet Construction</strong></mark> : Permet de placer jusqu'à 8 blocs à la fois.</p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Pioche en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/Pioche.png" alt="Pioche en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Efficacité VII</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Fortune III</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>3 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Effet</mark> Supplémentaire ❌</strong></p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Hache en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/Hache.png" alt="Hache en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Efficacité VII</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>3 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Effet</mark> Supplémentaire ❌</strong></p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Pelle en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/Pelle.png" alt="Pelle en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Efficacité VII</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>3 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Effet</mark> Supplémentaire ❌</strong></p>
+   </td>
+  </tr>
+  <tr>
+   <td align="center">
+     <p><mark style="color:red;"><strong>Canne à Pêche en Sucre d'Orge</strong></mark></p>
+     <p><figure><img src="../../.gitbook/assets/Codex/Outils/Caisse/SucreDorge/CanneAPeche.png" alt="Canne à Pêche en Sucre d'Orge"></figure></p>
+   </td>
+   <td>
+     <p>▸ <mark style="color:red;"><strong>Chance de la Mer IV</strong></mark></p>
+     <p>▸ <mark style="color:red;"><strong>Appât IV</strong></mark></p>
+   </td>
+   <td align="center">
+     <p><mark style="color:red;"><strong>3 500</strong></mark> de <mark style="color:red;"><strong>Durabilité</strong></mark></p>
+   </td>
+   <td>
+     <p><strong><mark style="color:red;">Aucun Effet</mark> Supplémentaire ❌</strong></p>
+   </td>
+  </tr>
+</table>
+
 ## 🤫 Et d'autres nouveaux outils sont à prévoir...
 
 Et voilà, vous connaissez désormais tout les outils du serveur ! À vous de les équiper pour vos meilleurs farms ! 😎

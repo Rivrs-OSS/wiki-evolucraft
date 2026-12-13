@@ -760,6 +760,40 @@ Si vous n'obtenez aucun lot **légendaire** ou **mythique** pendant un certain n
 | <mark style="color:purple;">**Légendaire**</mark> | **0/10** | **14%** |
 | <mark style="color:red;">**Mythique**</mark> | **0/30** | **5,16%** |
 
+### 🔸 <mark style="color:red;">Caisse Sucre d'Orge 🍭</mark>
+
+#### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
+
+La <mark style="color:red;">**Clé de la Caisse Sucre d'Orge**</mark> s'obtient pendant la [<mark style="color:green;">**deuxième partie de la mise à jour de Noël 🎄**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel) :
+
+* en l'achetant sur la <mark style="color:green;">**`/boutique`**</mark>, accessible directement depuis le menu de l'événement (**`/noel`**) ;
+* grâce aux <mark style="color:green;">**paliers d'achat communautaires**</mark> de l'événement (<mark style="color:green;">1 clé</mark> au palier 4 et <mark style="color:green;">2 clés</mark> au palier 5).
+
+#### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+
+<figure><img src="../.gitbook/assets/Les_Caisses/SucreDorge.png" alt="Récompenses de la Caisse Sucre d'Orge"></figure>
+
+| **Récompense** | **Pourcentage d'obtention** |
+| -------------- | --------------------------- |
+| <mark style="color:red;">**Casque Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Plastron Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Pantalon Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Bottes Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Épée en Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Planteur en Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Bâton de Pousse en Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Sceptre du Bâtisseur en Sucre d'Orge**</mark> | **5,55%** |
+| <mark style="color:red;">**Œuf de Familier Sucre d'Orge**</mark> _(Praline 50%, Flocon 35%, Comète 15%)_ | **5,55%** |
+| <mark style="color:red;">**Pack de Décorations**</mark> | **5,55%** |
+| <mark style="color:red;">**Cosmétique Aléatoire**</mark> | **5,55%** |
+| <mark style="color:red;">**Arme de Classe Aléatoire**</mark> | **5,55%** |
+| <mark style="color:red;">**Pierre de Téléportation**</mark> _(Donjon de Noël 70%, Donjon de Noël Héroïque 30%)_ | **5,55%** |
+| <mark style="color:red;">**Cadeau de Noël**</mark> _(Clé Aléatoire)_ | **5,55%** |
+| <mark style="color:red;">**12.000.000💰**</mark> | **5,55%** |
+| <mark style="color:red;">**Spawner Aléatoire ×2**</mark> _(Renard 33%, Golem de Neige 33%, Ours Polaire 33%)_ | **5,55%** |
+| <mark style="color:red;">**3 Bonbons Sucre d'Orge**</mark> _(+75 EXP)_ | **5,55%** |
+| <mark style="color:red;">**2 Clés Sucre d'Orge**</mark> | **5,55%** |
+
 ### 🔸 <mark style="color:green;">Et d'autres nouvelles caisses sont à prévoir...</mark>
 
 **Et voilà, vous connaissez désormais toutes les&#x20;**<mark style="color:green;">**caisses**</mark>**&#x20;du serveur ! À vous de jouer avec les dernières ! 😎** _Nous rappelons que jouer à la loterie comporte des risques d’addiction, faites-y attention ! 🤗_

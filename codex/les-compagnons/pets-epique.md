@@ -503,4 +503,16 @@ description: Retrouvez ici toute la liste des compagnons épiques dans le serveu
     </td>
     <td>* Œuf de famillier (Caisse maudite 👁️)</td>
   </tr>
+  <tr>
+   <td><mark style="color:blue;"><strong>Flocon</strong></mark></td>
+   <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Epique/Flocon.png" alt=""></figure></td>
+   <td>
+     <p><mark style="color:blue;"><strong>Niv. 1</strong></mark> → <mark style="color:blue;"><strong>❤️ Vie</strong></mark> +26</p>
+     <p><mark style="color:blue;"><strong>Niv. 5</strong></mark> → <mark style="color:blue;"><strong>+ 7.500</strong></mark> 💲/h</p>
+     <p><mark style="color:blue;"><strong>Niv. 10</strong></mark> → <mark style="color:blue;"><strong>+2,5%</strong></mark> d'argent <mark style="color:blue;"><strong>Bûcheron 🪚</strong></mark></p>
+     <p><mark style="color:blue;"><strong>Niv. 15</strong></mark> → <mark style="color:blue;"><strong>Saut Amélioré 🦘</strong></mark> (Permanent)</p>
+     <p><mark style="color:blue;"><strong>Niv. 20</strong></mark> → <mark style="color:blue;"><strong>💕 Régénération</strong></mark> +6</p>
+   </td>
+   <td>* Œuf de famillier (Caisse Sucre d'orge 🍭)</td>
+  </tr>
 </table>

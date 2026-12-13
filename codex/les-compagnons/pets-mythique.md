@@ -156,7 +156,20 @@ description: Retrouvez ici toute la liste des compagnons mythiques dans le serve
     </td>
     <td>
       <p> * Œuf de familier (Caisse Aquatique 🌊)</p>
-      <p> * Récompenses de Donjon Infini ♾️</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><mark style="color:red;"><strong>Comète</strong></mark></td>
+    <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Mythique/Comete.png" alt=""></figure></td>
+    <td>
+      <p><mark style="color:red;"><strong>Niv. 1</strong></mark> → <mark style="color:red;"><strong>+5%</strong></mark> sur la vente de <mark style="color:red;"><strong> Glace</strong></mark> au /shop</p>
+      <p><mark style="color:red;"><strong>Niv. 5</strong></mark> → <mark style="color:red;"><strong>🧪 Mana</strong></mark> +80</p>
+      <p><mark style="color:red;"><strong>Niv. 10</strong></mark> → <mark style="color:red;"><strong>+5%</strong></mark> d'EXP <mark style="color:red;"><strong>Métiers</strong></mark></p>
+      <p><mark style="color:red;"><strong>Niv. 15</strong></mark> → <mark style="color:red;"><strong>❤️ Vie</strong></mark> +42</p>
+      <p><mark style="color:red;"><strong>Niv. 20</strong></mark> → <mark style="color:red;"><strong>-5%</strong></mark> de temps de recharge des <mark style="color:red;"><strong>compétences</strong></mark></p>
+    </td>
+    <td>
+      <p> * Œuf de famillier (Caisse Sucre d'orge 🍭)</p>
     </td>
   </tr>
 </table>

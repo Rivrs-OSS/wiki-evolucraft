@@ -378,3 +378,77 @@ Le <mark style="color:red;">Parchemin Pain d'épices</mark> s'obtient dans :
 | <mark style="color:red;">**1 Carte de Classe Aléatoire Rare**</mark>                         |
 | <mark style="color:red;">**1 Carte de Classe Aléatoire Épique**</mark>                       |
 | <mark style="color:red;">**1 Carte de Classe Aléatoire Légendaire**</mark>                   |
+
+## 🔸 <mark style="color:purple;">Parchemin Maudit 👁️</mark>
+
+### 🔹 <mark style="color:green;">Son obtention 🤔</mark>
+
+Le <mark style="color:purple;">Parchemin Maudit</mark> s'obtient dans :
+* **La Caisse [Maudite 👁️](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite)**
+
+### 🔹 <mark style="color:green;">Ses récompenses 🎰</mark>
+
+| **Récompense** |
+| -------------- |
+| <mark style="color:purple;">**2 500 Écus Maudits**</mark> |
+| <mark style="color:purple;">**5 000 Écus Maudits**</mark> |
+| <mark style="color:purple;">**10 000 Écus Maudits**</mark> |
+| <mark style="color:purple;">**1 Fragment de Clé Maudite**</mark> |
+| <mark style="color:purple;">**1 Ticket de Donjon Maudit**</mark> |
+| <mark style="color:purple;">**10 Gemmes 💎**</mark> |
+| <mark style="color:purple;">**20 Gemmes 💎**</mark> |
+| <mark style="color:purple;">**50 Gemmes 💎**</mark> |
+| <mark style="color:purple;">**Spawner à Squelette**</mark> |
+| <mark style="color:purple;">**Spawner à Zombie**</mark> |
+| <mark style="color:purple;">**Spawner à Creeper**</mark> |
+| <mark style="color:purple;">**Spawner à Blaze**</mark> |
+| <mark style="color:purple;">**Spawner à Sorcière**</mark> |
+| <mark style="color:purple;">**65 000 💲**</mark> |
+| <mark style="color:purple;">**125 000 💲**</mark> |
+| <mark style="color:purple;">**250 000 💲**</mark> |
+| <mark style="color:purple;">**400 000 💲**</mark> |
+| <mark style="color:purple;">**500 000 💲**</mark> |
+| <mark style="color:purple;">**1 Bonbon aux Raisins**</mark> |
+| <mark style="color:purple;">**1 Bonbon à la Myrtille**</mark> |
+| <mark style="color:purple;">**1 Bonbon à l'Orange**</mark> |
+
+## 🔸 <mark style="color:red;">Parchemin Sucre d'Orge 🍭</mark>
+
+### 🔹 <mark style="color:green;">Son obtention 🤔</mark>
+
+Le <mark style="color:red;">Parchemin Sucre d'Orge</mark> s'obtient dans :
+* **Les récompenses du [Donjon de Noël 🎄](https://wiki.evolucraft.fr/codex/donjons/noel)**
+* **Les récompenses du [Donjon de Noël Héroïque ⭐](https://wiki.evolucraft.fr/codex/donjons/noel-heroique)**
+
+### 🔹 <mark style="color:green;">Ses récompenses 🎰</mark>
+
+| **Récompense** |
+| -------------- |
+| <mark style="color:red;">**1 Chaussette de Noël**</mark> |
+| <mark style="color:red;">**2 Chaussettes de Noël**</mark> |
+| <mark style="color:red;">**10 Chaussettes de Noël**</mark> |
+| <mark style="color:red;">**8 Fragments de Clé Sucre d'Orge**</mark> |
+| <mark style="color:red;">**10 Gemmes 💎**</mark> |
+| <mark style="color:red;">**20 Gemmes 💎**</mark> |
+| <mark style="color:red;">**50 Gemmes 💎**</mark> |
+| <mark style="color:red;">**Spawner à Squelette**</mark> |
+| <mark style="color:red;">**Spawner à Zombie**</mark> |
+| <mark style="color:red;">**Spawner à Creeper**</mark> |
+| <mark style="color:red;">**Spawner à Blaze**</mark> |
+| <mark style="color:red;">**Spawner à Ours Polaire**</mark> |
+| <mark style="color:red;">**Spawner à Golem de Neige**</mark> |
+| <mark style="color:red;">**Spawner à Gardien**</mark> |
+| <mark style="color:red;">**65 000 💲**</mark> |
+| <mark style="color:red;">**125 000 💲**</mark> |
+| <mark style="color:red;">**250 000 💲**</mark> |
+| <mark style="color:red;">**300 000 💲**</mark> |
+| <mark style="color:red;">**350 000 💲**</mark> |
+| <mark style="color:red;">**400 000 💲**</mark> |
+| <mark style="color:red;">**500 000 💲**</mark> |
+| <mark style="color:red;">**2 Bonbons à la Fraise**</mark> |
+| <mark style="color:red;">**2 Bonbons aux Raisins**</mark> |
+| <mark style="color:red;">**2 Bonbons à la Myrtille**</mark> |
+| <mark style="color:red;">**2 Bonbons à l'Orange**</mark> |
+| <mark style="color:red;">**1 Carte de Classe Aléatoire Rare**</mark> |
+| <mark style="color:red;">**1 Carte de Classe Aléatoire Épique**</mark> |
+| <mark style="color:red;">**1 Carte de Classe Aléatoire Légendaire**</mark> |

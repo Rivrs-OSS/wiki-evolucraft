@@ -241,4 +241,16 @@ description: Retrouvez ici toute la liste des compagnons communs dans le serveur
     </td>
     <td>* Œuf de famillier (Caisse Pain d'épice 🍪)</td>
   </tr>
+   <tr>
+    <td><mark style="color:green;"><strong>Praline</strong></mark></td>
+    <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Commun/Praline.png" alt=""></figure></td>
+    <td>
+     <p><mark style="color:green;"><strong>Niv. 1</strong></mark> → <mark style="color:green;"><strong>+5%</strong></mark> sur la vente de <mark style="color:green;"><strong>Bloc de neige</strong></mark> au /shop</p>
+     <p><mark style="color:green;"><strong>Niv. 5</strong></mark> → <mark style="color:green;"><strong>🏃‍♂️ Vitesse</strong></mark> +4</p> 
+     <p><mark style="color:green;"><strong>Niv. 10</strong></mark> → <mark style="color:green;"><strong>+ 1.500</strong></mark> 💲/h</p>
+     <p><mark style="color:green;"><strong>Niv. 15</strong></mark> → <mark style="color:green;"><strong>❤️ Vie</strong></mark> +12</p>
+     <p><mark style="color:green;"><strong>Niv. 20</strong></mark> → <mark style="color:green;"><strong>+2,5%</strong></mark> d'EXP <mark style="color:green;"><strong>Mineur ⛏️</strong></mark></p> 
+    </td>
+    <td>* Œuf de famillier (Caisse Sucre d'orge 🍭)</td>
+  </tr>
 </table>
