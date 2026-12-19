@@ -31,7 +31,7 @@ Lorsque les joueurs **<mark style="color:green;"><strong>tuent des monstres</str
 | <mark style="color:yellow;"><strong>👽 Mini Boss</strong></mark> | <mark style="color:yellow;"><strong>50 sucres d'orge</strong></mark> | <mark style="color:yellow;"><strong>95 sucres d'orge</strong></mark> |
 | <mark style="color:red;"><strong>🐉 Boss Final</strong></mark> | <mark style="color:red;"><strong>150 sucres d'orge</strong></mark> | <mark style="color:red;"><strong>250 sucres d'orge</strong></mark> |
 
-### 🔷 <mark style="color:blue;">Les flcons de neige ❄️</mark>
+### 🔷 <mark style="color:blue;">Les flocons de neige ❄️</mark>
 
 Durant l'**<mark style="color:green;"><strong>évènement hivernal de 2025</strong></mark>** ? Vous pouviez également récupérer des **<mark style="color:green;"><strong>sucres d'orge 🍭</strong></mark>** en cassant des **<mark style="color:green;"><strong>couches de neige</strong></mark>** ou des **<mark style="color:green;"><strong>blocs de neige</strong></mark>**, grâce aux **<mark style="color:green;"><strong>flocons de neige</strong></mark>** obtenus.
 
