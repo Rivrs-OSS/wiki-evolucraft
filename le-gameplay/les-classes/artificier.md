@@ -686,4 +686,18 @@ Les armes d'événement **ne peuvent pas être forgées**. Seules les **armes de
     <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
     <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
   </tr>
+  <tr>
+    <td><mark style="color:red;">Pistolet en Sucre d'Orge</mark></td>
+    <td><mark style="color:red;">Sucre d'Orge</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +62</mark></p>
+     <p><mark style="color:orange;">💀 Dégâts Critiques +22</mark></p>
+     <p><mark style="color:blue;">🏃‍♂️ Vitesse +12</mark></p>
+    </td>
+    <td><mark style="color:blue;">Givre ❄️</mark> ▸ <mark style="color:blue;">10% de chance</mark> de geler la cible pendant <mark style="color:blue;">2 secondes</mark></td>
+    <td>
+     <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#le-marche-noir-de-noel"><mark style="color:red;">Marché Noir de Noël 🧦</mark></a></p>
+     <p>▸ <mark style="color:red;">Arme de Classe Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#le-pack-de-noel"><mark style="color:red;">Pack de Noël 🎁</mark></a>)</p>
+    </td>
+  </tr>
 </table>

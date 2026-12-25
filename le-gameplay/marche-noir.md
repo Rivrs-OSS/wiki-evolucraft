@@ -385,6 +385,69 @@ Ces <mark style="color:green;"><strong>armes</strong></mark> vous octroient un <
 
 <figure><img src="../.gitbook/assets/Marche-Noir/Paques2026/Cosmétiques.png" alt=""><figcaption><strong>Menu du  <mark style="color:green;">marché noir des cométiques de Pâques 2026</mark></strong></figcaption></figure>
 
+### 🔸 <mark style="color:purple;">Boutique Maudite 👁️</mark>
+
+Ces items sont achetables avec des **<mark style="color:purple;">Écus Maudits</mark>**, que vous pouvez notamment obtenir grâce au **[<mark style="color:purple;">Parchemin Maudit</mark>](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-maudit) 👁️**.
+
+| **Items disponibles** | **Prix** |
+| --- | --- |
+| <mark style="color:purple;">**Casque du Fossoyeur**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Plastron du Fossoyeur**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Jambières du Fossoyeur**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Bottes du Fossoyeur**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Pioche du Fossoyeur**</mark> | **50.000 Écus Maudits** |
+| <mark style="color:purple;">**Hache du Fossoyeur**</mark> | **50.000 Écus Maudits** |
+| <mark style="color:purple;">**Pelle du Fossoyeur**</mark> | **50.000 Écus Maudits** |
+| <mark style="color:purple;">**Houe du Fossoyeur**</mark> | **50.000 Écus Maudits** |
+| <mark style="color:purple;">**Canne à Pêche du Fossoyeur**</mark> | **50.000 Écus Maudits** |
+| <mark style="color:purple;">**Parchemin Maudit**</mark> | **10.000 Écus Maudits** |
+| <mark style="color:purple;">**Peluche Aléatoire**</mark> | **20.000 Écus Maudits** |
+| <mark style="color:purple;">**Pack de Décoration**</mark> | **25.000 Écus Maudits** |
+| <mark style="color:purple;">**Cornes de Démon**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Ailes de Démon**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Fourche de Démon**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Capuche du Voyageur**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Faux du Voyageur**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Lanterne du Voyageur**</mark> *(Cosmétique)* | **40.000 Écus Maudits** |
+| <mark style="color:purple;">**Tag Maudit**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Tag Fossoyeur**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Tag Réprouvé**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Tag Spectre**</mark> | **60.000 Écus Maudits** |
+| <mark style="color:purple;">**Clé Maudite**</mark> | **16 Fragments de Clé Maudite** |
+
+<figure><img src="../.gitbook/assets/Marche-Noir/Maudit/Boutique.png" alt="Menu de la Boutique Maudite"><figcaption><strong>Menu de la <mark style="color:purple;">Boutique Maudite</mark></strong></figcaption></figure>
+
+### 🔸 <mark style="color:red;">Boutique Sucre d'Orge 🍭</mark>
+
+Ces items sont achetables avec des **<mark style="color:red;">Sucres d'Orge</mark>**, obtenables durant l'**[<mark style="color:red;">Événement de Noël 2026</mark>](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel) 🎄**.
+
+| **Items disponibles** | **Prix** |
+| --- | --- |
+| <mark style="color:red;">**Casquette du Facteur de Noël**</mark> *(Cosmétique)* | **40.000 Sucres d'Orge** |
+| <mark style="color:red;">**Sacoche du Facteur de Noël**</mark> *(Cosmétique)* | **40.000 Sucres d'Orge** |
+| <mark style="color:red;">**Canon à Confettis**</mark> *(Cosmétique)* | **40.000 Sucres d'Orge** |
+| <mark style="color:red;">**Bâton Pain d'Épice**</mark> *(Cosmétique)* | **40.000 Sucres d'Orge** |
+| <mark style="color:red;">**Cosmétique Aléatoire**</mark> | **30.000 Sucres d'Orge** |
+| <mark style="color:red;">**Pack de Décoration**</mark> | **25.000 Sucres d'Orge** |
+| <mark style="color:red;">**Bonbon Sucre d'Orge**</mark> | **15.000 Sucres d'Orge** |
+| <mark style="color:red;">**Booster Aléatoire**</mark> | **40.000 Sucres d'Orge** |
+| <mark style="color:red;">**Pierre de Téléportation**</mark> | **60.000 Sucres d'Orge** |
+| <mark style="color:red;">**Parchemin Sucre d'Orge**</mark> | **10.000 Sucres d'Orge** |
+| <mark style="color:red;">**Fragment de Clé Sucre d'Orge**</mark> | **25.000 Sucres d'Orge** |
+| <mark style="color:red;">**Tag Casse-Noisette**</mark> | **60.000 Sucres d'Orge** |
+| <mark style="color:red;">**Tag Yéti**</mark> | **60.000 Sucres d'Orge** |
+| <mark style="color:red;">**Tag Rudolphe**</mark> | **60.000 Sucres d'Orge** |
+| <mark style="color:red;">**Tag Grinch**</mark> | **60.000 Sucres d'Orge** |
+| <mark style="color:red;">**Peluche de Noël Aléatoire**</mark> | **20.000 Sucres d'Orge** |
+| <mark style="color:red;">**Pioche en Sucre d'Orge**</mark> | **75.000 Sucres d'Orge** |
+| <mark style="color:red;">**Hache en Sucre d'Orge**</mark> | **75.000 Sucres d'Orge** |
+| <mark style="color:red;">**Pelle en Sucre d'Orge**</mark> | **75.000 Sucres d'Orge** |
+| <mark style="color:red;">**Canne à Pêche en Sucre d'Orge**</mark> | **75.000 Sucres d'Orge** |
+| <mark style="color:red;">**Spawner Aléatoire**</mark> | **75.000 Sucres d'Orge** |
+| <mark style="color:red;">**Clé Sucre d'Orge**</mark> | **16 Fragments de Clé Sucre d'Orge** |
+
+<figure><img src="../.gitbook/assets/Marche-Noir/SucreDorge/Boutique.png" alt="Menu de la Boutique Sucre d'Orge"><figcaption><strong>Menu de la <mark style="color:red;">Boutique Sucre d'Orge</mark></strong></figcaption></figure>
+
 ## 💠 <mark style="color:green;">Les clés 🗝️</mark>
 
 ### 🔸 <mark style="color:blue;">Clé Givrée ❄️</mark>
@@ -427,5 +490,13 @@ Elle s'obtient en échange de **<mark style="color:green;">16 Fragments de Clé 
 ### 🔸 <mark style="color:yellow;">Clé de Pâques 2026 🐰</mark>
 La **<mark style="color:yellow;">Clé de Pâques</mark>** permet d'ouvrir la **[<mark style="color:yellow;">Caisse Pâques 2026 🥚</mark>](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-paques-2026)**.
 Elle s'obtient en échange de **<mark style="color:yellow;">16 Fragments de clé de Pâques</mark>**, disponibles dans la **<mark style="color:yellow;">boutique du monde pâques</mark>** avec **<mark style="color:yellow;">l'événement de Pâques</mark>** ou via les **<mark style="color:green;">fragments de clés aléatoire</mark>**.
+
+### 🔸 <mark style="color:purple;">Clé Maudite 👁️</mark>
+La **<mark style="color:purple;">Clé Maudite</mark>** permet d'ouvrir la **[<mark style="color:purple;">Caisse Maudite 👁️</mark>](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite)**.  
+Elle s'obtient en échange de **<mark style="color:purple;">16 Fragments de Clé Maudite</mark>**.
+
+### 🔸 <mark style="color:red;">Clé Sucre d'Orge 🍭</mark>
+La **<mark style="color:red;">Clé Sucre d'Orge</mark>** permet d'ouvrir la **[<mark style="color:red;">Caisse Sucre d'Orge 🍭</mark>](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-sucre-dorge)**.  
+Elle s'obtient en échange de **<mark style="color:red;">16 Fragments de Clé Sucre d'Orge</mark>**, disponibles dans la **<mark style="color:red;">Boutique Sucre d'Orge</mark>**.
 
 **Et voilà, vous savez tout sur le marché noir d'Évolucraft, mais attention… ceci doit rester secret 🤫**

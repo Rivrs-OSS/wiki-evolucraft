@@ -14,6 +14,18 @@ description: Retrouvez ici toute la liste des compagnons légendaires dans le se
     <td><mark style="color:purple;"><strong>Obtentions 🔍</strong></mark></td>
   </tr>
   <tr>
+   <td><mark style="color:purple;"><strong>Casse-Noisette</strong></mark></td>
+   <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Legendaire/CasseNoisette.png" alt="Casse-Noisette"></figure></td>
+   <td>
+      <p><mark style="color:purple;"><strong>Niv. 1</strong></mark> → <mark style="color:purple;"><strong>❤️ Vie</strong></mark> +30</p>
+      <p><mark style="color:purple;"><strong>Niv. 5</strong></mark> → <mark style="color:purple;"><strong>Célérité 1</strong></mark></p>
+      <p><mark style="color:purple;"><strong>Niv. 10</strong></mark> → <mark style="color:purple;"><strong>+5%</strong></mark> d'argent sur <mark style="color:purple;"><strong>TOUS les métiers</strong></mark></p>
+      <p><mark style="color:purple;"><strong>Niv. 15</strong></mark> → <mark style="color:purple;"><strong>🥊 Chance de Critique</strong></mark> +5%</p>
+      <p><mark style="color:purple;"><strong>Niv. 20</strong></mark> → <mark style="color:purple;"><strong>Force I</strong></mark></p>
+   </td>
+   <td>* <a href="https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#le-pack-de-noel">Pack de Noël 🎁</a></td>
+  </tr>
+  <tr>
     <td><mark style="color:purple;"><strong>Bruce</strong></mark></td>
     <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Legendaire/Bruce.png" alt=""></figure></td>
     <td>
