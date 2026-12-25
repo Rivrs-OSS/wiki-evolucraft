@@ -93,6 +93,35 @@ En cliquant sur la **clé** dans le menu de l'événement, vous serez redirigé 
 
 Retrouvez toutes les récompenses de cette caisse sur la page [**Les Caisses 🎁**](https://wiki.evolucraft.fr/le-gameplay/les-caisses).
 
+### 🎁 Le pack de Noël
+
+Un nouveau bouton, **« Pack de Noël »**, est apparu dans le menu de l'événement. Il permet d'acheter des **clés Sucre d'Orge en réduction** ainsi qu'un **pack exclusif**.
+
+#### 🔑 Les clés en réduction
+
+| **Offre** | **Prix** | **Réduction** |
+| --------- | :------: | :-----------: |
+| <mark style="color:red;">**1 Clé Sucre d'Orge**</mark> | **680 Gemmes 💎** | **-20%** |
+| <mark style="color:red;">**5 Clés Sucre d'Orge**</mark> | **3.200 Gemmes 💎** | **-20%** |
+| <mark style="color:red;">**10 Clés Sucre d'Orge**</mark> | **6.400 Gemmes 💎** | **-20%** |
+
+#### 🎄 Le contenu du pack
+
+Le **Pack de Noël** est disponible au prix de **2.990 Gemmes 💎**. Il contient :
+
+* **1 familier [Casse-Noisette](https://wiki.evolucraft.fr/codex/les-compagnons/pets-legendaire)** (légendaire)
+* **3 Clés Sucre d'Orge**
+* **1 Arme de Classe en Sucre d'Orge Aléatoire**
+* **2 Spawners Aléatoires de Noël**
+* **1 Booster Aléatoire de Noël**
+* **5 Bonbons Sucre d'Orge**
+* **2 Parchemins d'Aventure Impossible**
+* **2 Cadeaux de Noël**
+* **2 Peluches de Noël Aléatoires**
+* **1 titre « Flocon »**
+* **1 set de cosmétiques Pudding** (3 cosmétiques)
+* **Meubles d'hiver** (18 modèles, en 2 exemplaires chacun)
+
 ### 🏆 Le classement
 
 Le **sapin** du menu affiche le **classement des joueurs ayant récolté le plus de sucres d'orge** 🍭, ainsi que les **récompenses** prévues pour les joueurs du **top**.

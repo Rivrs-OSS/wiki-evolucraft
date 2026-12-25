@@ -673,7 +673,7 @@ La <mark style="color:green;">**Clé de la Caisse Élémentaire**</mark> s'obtie
 | <mark style="color:orange;">**Pantalon Élémental**</mark>                     | **5,55%**                   |
 | <mark style="color:orange;">**Bottes Élémentales**</mark>                     | **5,55%**                   |
 | <mark style="color:orange;">**Arme de Classe Aléatoire**</mark>               | **5,55%**                   |
-| <mark style="color:orange;">**Fragments de Clé ×6**</mark>                   | **5,55%**                   |
+| <mark style="color:orange;">**6 Fragments de Clé Aléatoire**</mark>                   | **5,55%**                   |
 | <mark style="color:orange;">**Oeuf de Familier Élémental**</mark> _(Pytyx 40%, Zephyrn 35%, Aquarok 25%)_ | **5,55%**                   |
 | <mark style="color:orange;">**Carte de Classe Aléatoire Mythique**</mark>     | **5,55%**                   |
 | <mark style="color:orange;">**Carte de Classe Avatar**</mark>                 | **5,55%**                   |
@@ -691,9 +691,11 @@ La <mark style="color:green;">**Clé de la Caisse Élémentaire**</mark> s'obtie
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-Les informations concernant l'obtention de la <mark style="color:purple;">**Clé de la Caisse Maudite**</mark> seront ajoutées prochainement.
+La <mark style="color:purple;">**Clé de la Caisse Maudite**</mark> s'obtient via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-maudite) en échange de <mark style="color:purple;">**16 Fragments de Clé Maudite**</mark>.
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+
+<figure><img src="../.gitbook/assets/Les_Caisses/Maudite.png" alt="Récompenses de la Caisse Maudite"></figure>
 
 | **Récompense** | **Pourcentage d'obtention** |
 | -------------- | --------------------------- |
@@ -710,7 +712,7 @@ Les informations concernant l'obtention de la <mark style="color:purple;">**Clé
 | <mark style="color:purple;">**Œuf de Familier Maudit**</mark> _(Œil Maudit 40%, Vouivre Maudite 35%, Diablotin Maudit 25%)_ | **5,56%** |
 | <mark style="color:purple;">**Cosmétique Aléatoire**</mark> | **5,56%** |
 | <mark style="color:purple;">**Carte de Classe Aléatoire**</mark> _(Épique 60%, Légendaire 35%, Mythique 5%)_ | **5,56%** |
-| <mark style="color:purple;">**4 Tickets de Donjon Maudit**</mark> | **5,56%** |
+| <mark style="color:purple;">**Booster Aléatoire**</mark> | **5,56%** |
 | <mark style="color:purple;">**3 Parchemins Maudits**</mark> | **5,56%** |
 | <mark style="color:purple;">**12.000.000💰**</mark> | **5,56%** |
 | <mark style="color:purple;">**Adamantium Maudit**</mark> | **5,56%** |
@@ -767,7 +769,9 @@ Si vous n'obtenez aucun lot **légendaire** ou **mythique** pendant un certain n
 La <mark style="color:red;">**Clé de la Caisse Sucre d'Orge**</mark> s'obtient pendant la [<mark style="color:green;">**deuxième partie de la mise à jour de Noël 🎄**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel) :
 
 * en l'achetant sur la <mark style="color:green;">**`/boutique`**</mark>, accessible directement depuis le menu de l'événement (**`/noel`**) ;
-* grâce aux <mark style="color:green;">**paliers d'achat communautaires**</mark> de l'événement (<mark style="color:green;">1 clé</mark> au palier 4 et <mark style="color:green;">2 clés</mark> au palier 5).
+* via le [<mark style="color:green;">**Pack de Noël 🎁**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#le-pack-de-noel), qui propose aussi des <mark style="color:green;">**clés en réduction**</mark> ;
+* grâce aux <mark style="color:green;">**paliers d'achat communautaires**</mark> de l'événement (<mark style="color:green;">1 clé</mark> au palier 4 et <mark style="color:green;">2 clés</mark> au palier 5) ;
+* via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-sucre-dorge) en échange de <mark style="color:red;">**16 Fragments de Clé Sucre d'Orge**</mark>.
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
